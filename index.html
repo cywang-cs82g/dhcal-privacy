@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>隱私權政策｜生活日曆</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --text: #1f2430;
+      --muted: #5a6275;
+      --border: #e3e6ef;
+      --accent: #4c3b8a;
+      --accent-soft: #f0edfa;
+      --warn-bg: #fff8e6;
+      --warn-border: #f0c975;
+      --warn-text: #6a4c00;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #12121f;
+        --card: #1a1a2e;
+        --text: #eef0f7;
+        --muted: #a6aec4;
+        --border: #2c2d48;
+        --accent: #ffe5a3;
+        --accent-soft: #262445;
+        --warn-bg: #2a2417;
+        --warn-border: #8a6d2b;
+        --warn-text: #ffe5a3;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      font-size: 16px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.3;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 19px;
+      color: var(--accent);
+    }
+
+    p { margin: 8px 0; }
+
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 22px;
+    }
+
+    li { margin-bottom: 6px; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 16px;
+      font-size: 14.5px;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--accent-soft);
+      font-weight: 600;
+    }
+
+    .notice {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-text);
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-size: 14.5px;
+      margin: 16px 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--accent-soft);
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+
+    @media (max-width: 600px) {
+      .card { padding: 22px 18px; }
+      h1 { font-size: 24px; }
+      table, thead, tbody, th, td, tr { font-size: 13.5px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <article class="card">
+      <header>
+        <div class="badge">Privacy Policy</div>
+        <h1>生活日曆 隱私權政策</h1>
+        <p class="meta">
+          應用程式套件名稱：<code>com.koapp.ycallendar</code><br />
+          最後更新日期：2026 年 12 月 20 日<br />
+          開發者：dhwang
+        </p>
+      </header>
+
+      <p>
+        感謝您使用「<strong>生活日曆</strong>」（以下簡稱「本應用程式」）。我們重視您的隱私權，本隱私權政策說明本應用程式如何使用裝置權限、處理與保護您的資料，以及您所擁有的控制權。
+      </p>
+
+      <h2>一、我們沒有自建後端伺服器收集您的個人資料</h2>
+      <p>
+        本應用程式不會建立自有帳號系統，也不會將您的行事曆行程、個人記事、日期標記、自訂提醒或八字命盤記錄上傳至開發者自有的伺服器。上述資料原則上皆儲存於您的裝置本機中。
+      </p>
+
+      <h2>二、裝置權限與使用目的</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>權限名稱</th>
+            <th>用途說明</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>READ_CALENDAR</code> / <code>WRITE_CALENDAR</code></td>
+            <td>僅於您授權後，在裝置本機讀取、顯示、新增與編輯您手機內建的行事曆行程（如 Google 日曆、Outlook 或共享日曆）。行程內容不會傳送至開發者伺服器。</td>
+          </tr>
+          <tr>
+            <td><code>POST_NOTIFICATIONS</code></td>
+            <td>發送您所設定的單次／定期提醒通知與每日概要推播。</td>
+          </tr>
+          <tr>
+            <td><code>SCHEDULE_EXACT_ALARM</code> / <code>USE_EXACT_ALARM</code></td>
+            <td>確保行事曆提醒通知準時觸發，並維持桌面小工具跨日自動更新。</td>
+          </tr>
+          <tr>
+            <td><code>RECEIVE_BOOT_COMPLETED</code></td>
+            <td>裝置重新開機後，自動重新排程提醒通知與小工具更新。</td>
+          </tr>
+          <tr>
+            <td><code>INTERNET</code></td>
+            <td>用於同步台灣節日／辦公日曆表與您訂閱的 iCal (<code>.ics</code>) 來源、載入廣告、驗證 Google Play 購買狀態，以及執行您主動啟用的 Google 雲端硬碟備份。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>三、第三方服務與可能處理的資料</h2>
+      <p>為提供廣告、雲端備份與應用程式內購功能，本應用程式整合了以下 Google 服務。所有資料傳輸均透過 HTTPS 加密進行：</p>
+
+      <ul>
+        <li>
+          <strong>Google Mobile Ads SDK（AdMob 廣告）</strong><br />
+          用於顯示橫幅、插頁與獎勵式廣告（購買「永久移除廣告」後將停止顯示）。AdMob SDK 可能會自動收集並傳輸以下資料至 Google，用於廣告投遞、成效分析、預防詐欺與安全性維護：
+          <ul>
+            <li>約略位置資訊（由 IP 位址推估）</li>
+            <li>應用程式互動資料（如廣告曝光與點擊事件）</li>
+            <li>當機記錄與診斷資訊</li>
+            <li>裝置或其他 ID（如 Google 廣告 ID / AAID）</li>
+          </ul>
+          您可於 Android 系統「設定 → Google → 廣告」中重設或刪除廣告 ID，或參閱
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 隱私權政策</a>
+          與
+          <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google 廣告政策</a>。
+        </li>
+        <li>
+          <strong>Google 登入與 Google 雲端硬碟備份（選用功能）</strong><br />
+          僅在您主動開啟「雲端備份」時，本應用程式才會請求 <code>userinfo.email</code> 與 <code>drive.appdata</code> 權限：
+          <ul>
+            <li>電子郵件地址僅用於在應用程式內顯示目前連結的 Google 帳號。</li>
+            <li>備份檔案（<code>dhcal_cloud_backup_v1.json</code>，含個人記事、八字命盤記錄、自訂放假／工作日、日期標記、提醒設定與 iCal 訂閱設定）僅儲存於<strong>您自己的 Google 雲端硬碟應用程式專屬資料夾（appDataFolder）</strong>中，開發者無法讀取或存取。</li>
+          </ul>
+          若您未啟用雲端備份，本應用程式不會要求 Google 登入。您也可以隨時改用本機 JSON 匯出／匯入功能自行管理備份檔。
+        </li>
+        <li>
+          <strong>Google Play 帳單（Google Play Billing）</strong><br />
+          應用程式內購（如「永久移除廣告」及未來選用訂閱方案）之付款流程完全由 Google Play 處理。本應用程式不會收集或儲存您的信用卡號碼、銀行帳戶或其他財務付款資訊。
+        </li>
+      </ul>
+
+      <h2>四、資料保留、刪除與撤銷授權方式</h2>
+      <ul>
+        <li><strong>刪除本機資料</strong>：您可透過 Android 系統「設定 → 應用程式 → 生活日曆 → 儲存空間 → 清除資料」，或直接解除安裝本應用程式，即可刪除所有本機儲存的資料。</li>
+        <li><strong>刪除雲端備份與撤銷 Google 存取權</strong>：
+          <ol>
+            <li>前往您的 <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google 帳戶第三方存取權管理頁面</a>，移除「生活日曆」的存取授權。</li>
+            <li>前往 Google 雲端硬碟網頁版「設定 → 管理應用程式」，找到「生活日曆」並刪除隱藏的應用程式資料，即可永久清除雲端備份檔。</li>
+          </ol>
+        </li>
+        <li><strong>撤銷行事曆／通知權限</strong>：您可隨時於 Android 系統「設定 → 應用程式 → 生活日曆 → 權限」中關閉相關權限，不會影響其他無需該權限的功能。</li>
+      </ul>
+
+      <h2>五、兒童隱私</h2>
+      <p>
+        本應用程式並非針對 13 歲以下兒童設計，亦不會刻意收集 13 歲以下兒童的個人資訊。若您認為有兒童在未經家長或監護人同意下提供了相關資料，請透過下方信箱聯繫我們。
+      </p>
+
+      <div class="notice">
+        <strong>六、民俗與命理內容免責聲明：</strong>
+        本應用程式所提供之黃曆宜忌、節氣習俗、十二生肖、魯班尺、飲食相剋、八字排盤與稱骨歌等內容，僅供傳統文化參考與娛樂用途，不構成任何醫療、財務、法律或重大決策建議。飲食與健康相關事項如遇身體不適，請優先諮詢專業醫師。
+      </div>
+
+      <h2>七、隱私權政策之修訂</h2>
+      <p>
+        我們可能會因應功能調整或法規要求不定期更新本政策。更新後的內容將發布於本頁面，並於頂部標註最新更新日期。
+      </p>
+
+      <h2>八、聯絡我們</h2>
+      <p>
+        若您對本隱私權政策或資料處理方式有任何疑問或建議，請透過電子郵件與我們聯繫：<br />
+        聯絡信箱：<a href="mailto:dhphone@outlook.com">dhphone@outlook.com</a>
+      </p>
+
+      <footer>
+        © 2026 dhwang｜生活日曆（<code>com.koapp.ycallendar</code>）
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
